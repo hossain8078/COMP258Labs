@@ -3,7 +3,10 @@
 Java lab exercises for COMP 258: Data Structures and Frameworks.
 Java lab exercises for COMP 258: Data Structures and Frameworks.
 
+[![Architecture diagram of hossain8078/comp258labs](https://gitdiagram.com/hossain8078/comp258labs/diagram.png)](https://gitdiagram.com/hossain8078/comp258labs?utm_source=readme&utm_medium=picture)
 [View the architecture diagram on GitDiagram](https://gitdiagram.com/hossain8078/comp258labs)
+
+
 ## Overview
 
 The repository contains one NetBeans project located directly in the
