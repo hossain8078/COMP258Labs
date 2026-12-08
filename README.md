@@ -2,7 +2,7 @@
 
 Java lab exercises for COMP 258: Data Structures and Frameworks.
 
-[View the architecture diagram on GitDiagram](https://gitdiagram.com/hossain8078/comp258labs)
+[![Architecture diagram of hossain8078/comp258labs](https://gitdiagram.com/hossain8078/comp258labs/diagram.png)](https://gitdiagram.com/hossain8078/comp258labs)
 
 ## Overview
 
